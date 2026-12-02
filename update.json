@@ -1,0 +1,25 @@
+{
+ "format": 1,
+ "app": {
+  "versionCode": 2,
+  "versionName": "1.0.0",
+  "url": "https://github.com/zazabilal779-sys/legal-library-updates/releases/latest",
+  "notes": ""
+ },
+ "packages": [
+  {
+   "id": "dz.traffic.26-09",
+   "version": 2,
+   "title": "قانون المرور الجزائري",
+   "url": "https://raw.githubusercontent.com/zazabilal779-sys/legal-library-updates/main/packages/dz_traffic_26_09.json",
+   "sha256": "44994adf213bbfe68c257dc1195a3aacf52073952aae1fc1a2d9935bf20c6f0a"
+  },
+  {
+   "id": "dz.transport.coordination",
+   "version": 1,
+   "title": "تنسيق النقل",
+   "url": "https://raw.githubusercontent.com/zazabilal779-sys/legal-library-updates/main/packages/dz_transport.json",
+   "sha256": "9845ef25e4c13511cee57e28782e3488a4dda456b0d106d00822d5d918a4ae99"
+  }
+ ]
+}

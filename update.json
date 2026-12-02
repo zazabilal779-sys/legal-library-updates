@@ -1,10 +1,10 @@
 {
  "format": 1,
  "app": {
-  "versionCode": 3,
-  "versionName": "1.0.1",
+  "versionCode": 4,
+  "versionName": "1.0.2",
   "url": "https://github.com/zazabilal779-sys/legal-library-updates/releases/latest",
-  "notes": "شاشة دخول جديدة، تصحيح المادة 250 في المخالفتين أ.1-1 وأ.1-2، وتحسينات في الواجهة."
+  "notes": "إصلاح أزرار التصفية في البحث."
  },
  "packages": [
   {

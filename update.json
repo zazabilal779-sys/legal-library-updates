@@ -1,18 +1,18 @@
 {
  "format": 1,
  "app": {
-  "versionCode": 2,
-  "versionName": "1.0.0",
+  "versionCode": 3,
+  "versionName": "1.0.1",
   "url": "https://github.com/zazabilal779-sys/legal-library-updates/releases/latest",
-  "notes": ""
+  "notes": "شاشة دخول جديدة، تصحيح المادة 250 في المخالفتين أ.1-1 وأ.1-2، وتحسينات في الواجهة."
  },
  "packages": [
   {
    "id": "dz.traffic.26-09",
-   "version": 2,
+   "version": 3,
    "title": "قانون المرور الجزائري",
    "url": "https://raw.githubusercontent.com/zazabilal779-sys/legal-library-updates/main/packages/dz_traffic_26_09.json",
-   "sha256": "44994adf213bbfe68c257dc1195a3aacf52073952aae1fc1a2d9935bf20c6f0a"
+   "sha256": "2bb09d2b4e0f8271bb2e1e9323d15d582a611e9a334bcdd170d43407801e1c55"
   },
   {
    "id": "dz.transport.coordination",

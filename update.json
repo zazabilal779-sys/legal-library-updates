@@ -16,10 +16,10 @@
   },
   {
    "id": "dz.transport.coordination",
-   "version": 1,
+   "version": 2,
    "title": "تنسيق النقل",
    "url": "https://raw.githubusercontent.com/zazabilal779-sys/legal-library-updates/main/packages/dz_transport.json",
-   "sha256": "9845ef25e4c13511cee57e28782e3488a4dda456b0d106d00822d5d918a4ae99"
+   "sha256": "e15257b97eb4c4c6e9e427a36d8ebf7f6681536df7443c9d8ca7174db167cd76"
   }
  ]
 }
